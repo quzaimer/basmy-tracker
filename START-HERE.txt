@@ -1,0 +1,85 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║     🚌 BAS.MY KOTA SETAR - REAL-TIME TRACKER 🚌            ║
+║                                                              ║
+║              SELAMAT DATANG! MULA DI SINI                   ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 CHECKLIST - IKUT STEP BY STEP:
+
+┌─ STEP 1: PREPARATION ────────────────────────────────────┐
+│                                                           │
+│ ☐ Install Node.js dari https://nodejs.org/              │
+│   (Download LTS version)                                 │
+│                                                           │
+│ ☐ Verify installation:                                  │
+│   Buka terminal/cmd, taip: node --version               │
+│   Should show: v18.x.x atau lebih tinggi                │
+│                                                           │
+└───────────────────────────────────────────────────────────┘
+
+┌─ STEP 2: SETUP PROJECT ──────────────────────────────────┐
+│                                                           │
+│ ☐ Buka terminal dalam folder "basmy-tracker"            │
+│                                                           │
+│ ☐ Run command:                                           │
+│   npm install                                            │
+│   (Tunggu 1-2 minit)                                    │
+│                                                           │
+└───────────────────────────────────────────────────────────┘
+
+┌─ STEP 3: RUN THE APP ────────────────────────────────────┐
+│                                                           │
+│ ☐ Run command:                                           │
+│   npm run dev                                            │
+│                                                           │
+│ ☐ Buka browser, pergi ke:                               │
+│   http://localhost:5173                                  │
+│                                                           │
+│ ☐ DONE! Sepatutnya nampak peta dengan bas! 🎉          │
+│                                                           │
+└───────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION:
+
+1. PROJECT-OVERVIEW.md  → Start here untuk overview
+2. QUICKSTART.md        → 5-minit setup guide (Bahasa)
+3. README.md            → Full technical documentation
+4. DEPLOYMENT.md        → Deploy to internet (FREE)
+5. ENHANCEMENTS.md      → Ideas untuk add more features
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 APA YANG APP NI BUAT?
+
+✨ Track semua bas BAS.MY Kota Setar LIVE
+🗺️ Interactive map dengan colored markers
+🔄 Auto-update every 30 seconds
+📍 Click bas untuk lihat details
+🎨 13 laluan dengan warna berbeza
+📱 Works on desktop & mobile
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ ADA MASALAH?
+
+1. Read QUICKSTART.md (step-by-step dalam Bahasa)
+2. Check troubleshooting section in README.md
+3. Make sure Node.js installed correctly
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 LEPAS DAH RUN, NAK BUAT APA?
+
+→ Deploy online (FREE!) - Read DEPLOYMENT.md
+→ Add more features - Read ENHANCEMENTS.md
+→ Customize colors/design - Edit src/components/BusMap.jsx
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SELAMAT MENCUBA! 🎉
+
+Made with ❤️ for Malaysia's public transport
